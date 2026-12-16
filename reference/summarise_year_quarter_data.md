@@ -23,6 +23,10 @@ summarise_year_quarter_data(year_quarter_data, digits = 3)
   `PSS drug_deaths`, `no PSS drug_deaths`, and cumulative measures of
   deaths and overdoses averted.
 
+- digits:
+
+  Number of digits to round to, default is 3.
+
 ## Value
 
 A tibble summarizing median (and uncertainty) estimates for each model

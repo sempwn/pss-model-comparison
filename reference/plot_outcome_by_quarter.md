@@ -7,7 +7,11 @@ grouped and colored by `model`. This is useful for comparing outcomes
 ## Usage
 
 ``` r
-plot_outcome_by_quarter(plot_data, outcome = "PSS drug_deaths")
+plot_outcome_by_quarter(
+  plot_data,
+  outcome = "PSS drug_deaths",
+  legend_position = "none"
+)
 ```
 
 ## Arguments
@@ -23,6 +27,10 @@ plot_outcome_by_quarter(plot_data, outcome = "PSS drug_deaths")
 
   A character string specifying the name of the outcome column in
   `plot_data` to be plotted. Defaults to `"PSS drug_deaths"`.
+
+- legend_position:
+
+  Defaults to `"none"`.
 
 ## Value
 

@@ -25,4 +25,4 @@ summarise_events_averted(model_data, event = "deaths", digits = 2)
 
 ## Value
 
-[`dplyr::tibble()`](https://dplyr.tidyverse.org/reference/reexports.html)
+[`dplyr::tibble()`](https://tibble.tidyverse.org/reference/tibble.html)
