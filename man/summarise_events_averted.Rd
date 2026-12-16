@@ -14,7 +14,7 @@ summarise_events_averted(model_data, event = "deaths", digits = 2)
 \item{digits}{number of significant digits}
 }
 \value{
-\code{\link[dplyr:reexports]{dplyr::tibble()}}
+\code{\link[dplyr:tibble]{dplyr::tibble()}}
 }
 \description{
 summarise deaths averted

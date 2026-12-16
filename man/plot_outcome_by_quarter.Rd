@@ -4,7 +4,11 @@
 \alias{plot_outcome_by_quarter}
 \title{Plot Outcome by Year-Quarter and Model}
 \usage{
-plot_outcome_by_quarter(plot_data, outcome = "PSS drug_deaths")
+plot_outcome_by_quarter(
+  plot_data,
+  outcome = "PSS drug_deaths",
+  legend_position = "none"
+)
 }
 \arguments{
 \item{plot_data}{A data frame containing at least the columns \code{year_quarter},
@@ -14,6 +18,8 @@ the model group.}
 
 \item{outcome}{A character string specifying the name of the outcome column
 in \code{plot_data} to be plotted. Defaults to \code{"PSS drug_deaths"}.}
+
+\item{legend_position}{Defaults to \code{"none"}.}
 }
 \value{
 A \code{ggplot2} object representing the boxplot of the specified outcome

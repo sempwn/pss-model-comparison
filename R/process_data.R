@@ -49,6 +49,7 @@ calculate_year_quarter_data <- function(model_data) {
 #'   with columns such as `year_quarter`, `model`, `PSS overdoses`,
 #'   `no PSS overdoses`, `PSS drug_deaths`, `no PSS drug_deaths`,
 #'   and cumulative measures of deaths and overdoses averted.
+#' @param digits Number of digits to round to, default is 3.
 #'
 #' @return A tibble summarizing median (and uncertainty) estimates for each
 #'   model and year-quarter combination. Includes the following columns:

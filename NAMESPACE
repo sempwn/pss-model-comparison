@@ -7,6 +7,7 @@ export(get_low_medium_high_breaks)
 export(get_max_min_breaks)
 export(load_data)
 export(load_sensitivity_analysis_data)
+export(path_sanitize)
 export(plot_deaths_averted_lines)
 export(plot_model_difference_heatmap)
 export(plot_outcome_by_quarter)
@@ -15,16 +16,22 @@ export(process_twsa_data)
 export(summarise_events_averted)
 export(summarise_year_quarter_data)
 export(twsa_heatmap_plot)
-importFrom(dplyr,across)
-importFrom(dplyr,group_by)
-importFrom(dplyr,select)
-importFrom(dplyr,summarise)
-importFrom(dplyr,where)
-importFrom(ggplot2,aes)
-importFrom(ggplot2,geom_boxplot)
-importFrom(ggplot2,ggplot)
-importFrom(ggplot2,theme_classic)
+importFrom(dplyr,
+  across,
+  group_by,
+  select,
+  summarise,
+  where
+)
+importFrom(ggplot2,
+  aes,
+  geom_boxplot,
+  ggplot,
+  theme_classic
+)
 importFrom(here,here)
-importFrom(stats,median)
-importFrom(stats,quantile)
+importFrom(stats,
+  median,
+  quantile
+)
 importFrom(stringr,str_replace_all)

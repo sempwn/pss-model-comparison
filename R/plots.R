@@ -41,7 +41,7 @@ plot_outcome_by_quarter <- function(plot_data, outcome = "PSS drug_deaths",
     ggplot2::theme_classic() +
     ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 45, hjust = 1),
                    legend.position = legend_position) +
-    ggplot2::labs(fill = "")
+    ggplot2::labs(fill = "", x = "")
 
   return(g)
 }
@@ -106,7 +106,10 @@ plot_deaths_averted_lines <- function(model_data) {
     ) +
     ggplot2::theme_classic() +
     ggplot2::theme(legend.position = "bottom") +
-    ggplot2::guides(colour = ggplot2::guide_legend(override.aes = list(alpha = 1)))
+    ggplot2::guides(colour = ggplot2::guide_legend(
+      override.aes = list(alpha = 1))
+      ) +
+    ggplot2::labs(x = "")
 }
 
 #' Remove any special characters from a string

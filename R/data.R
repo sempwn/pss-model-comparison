@@ -47,7 +47,7 @@ load_data <- function(round = "one") {
   all_data <- all_data |>
     dplyr::mutate(
       date = lubridate::ymd(glue::glue("{year}-{month}-01")),
-      year_quarter = lubridate::quarter(date, type = "year_start/end")
+      year_quarter = glue::glue("{lubridate::year(date)} Q{lubridate::quarter(date)}")
     )
   return(all_data)
 }
@@ -195,7 +195,7 @@ load_otem_sensitivity_analysis_data <- function() {
 #'
 #' @details Input CSVs include raw variables (e.g., `oud_incidence`,
 #'   `retention_rate`, `mortality_ratio`) which are scaled and mapped to
-#'   `x_scale` and `y_scale` using [scale_and_rename_columns()].
+#'   `x_scale` and `y_scale`
 #'
 #' @return A named list with two elements:
 #'   \describe{

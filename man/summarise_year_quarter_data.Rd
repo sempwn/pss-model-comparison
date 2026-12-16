@@ -12,6 +12,8 @@ summarise_year_quarter_data(year_quarter_data, digits = 3)
 with columns such as \code{year_quarter}, \code{model}, \verb{PSS overdoses},
 \verb{no PSS overdoses}, \verb{PSS drug_deaths}, \verb{no PSS drug_deaths},
 and cumulative measures of deaths and overdoses averted.}
+
+\item{digits}{Number of digits to round to, default is 3.}
 }
 \value{
 A tibble summarizing median (and uncertainty) estimates for each
